@@ -1,0 +1,5 @@
+*.duckdb
+.env
+.venv/
+target/
+__pycache__/
